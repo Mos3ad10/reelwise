@@ -1,0 +1,17 @@
+{
+  "dev": {
+    "requests": 50,
+    "causes": {
+      "flat_scores": 12
+    },
+    "flat_retry_requests": 21
+  },
+  "test": {
+    "requests": 40,
+    "causes": {
+      "flat_scores": 8,
+      "HTTPStatusError Server error '500 Internal Server Error' for url 'http://localhost:11434/api/chat'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500": 2
+    },
+    "flat_retry_requests": 21
+  }
+}

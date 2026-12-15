@@ -1,0 +1,17 @@
+{
+  "dataset": "alanvourch/tmdb-movies-daily-updates",
+  "poster_identity": "CSV poster_path and tmdb_id",
+  "title_search_used": false,
+  "audit": {
+    "tmdb": 100,
+    "poster": 100,
+    "overview": 100,
+    "provider": 86,
+    "error": 0,
+    "rows": 100000,
+    "columns": 29,
+    "titles": 90040,
+    "sample": 100,
+    "identity": "CSV TMDb ID; no title search"
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reelwise | Movie recommendation with Qwen 3 8B</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#080a10;color:#fff7ef;font:2.05cqw/1.44 Arial,sans-serif;height:100dvh;display:grid;place-items:center}
+main{position:relative;width:min(100vw,177.7778dvh);aspect-ratio:16/9;background:#101421;container-type:inline-size}
+section{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:4cqw 6cqw 6cqw;font-size:2.05cqw}
+section.active{display:flex}
+h1{margin:0 0 1.25cqw;font-size:3.9cqw;line-height:1.1;letter-spacing:-.045em}
+p{margin:0 0 1.7cqw;color:#dbe0ec}
+#s1{background:linear-gradient(90deg,#0c0c12ee,transparent 95%),url(CINEMA_IMAGE) 74% center/cover}
+#s1 h1{font-size:9cqw;letter-spacing:-.07em}#s1 p{max-width:47cqw;font-size:2.5cqw;color:#ffbd91}
+.split{display:grid;grid-template-columns:56% 41%;gap:3%;align-items:center;margin-top:1.8cqw}
+strong{font-size:4.3cqw;color:#ffad72;letter-spacing:-.05em;line-height:1.3}
+img{max-width:100%;max-height:32cqw;object-fit:contain}
+ol{list-style:none;counter-reset:step;padding:0;margin:1.5cqw 0 0}
+li{counter-increment:step;display:grid;grid-template-columns:6% 28% 66%;align-items:center;position:relative;min-height:7.7cqw}
+li:before{content:counter(step,decimal-leading-zero);color:#ffad72;font-weight:bold}
+li:not(:last-child):after{position:absolute;left:1.08cqw;bottom:-1.65cqw;height:3.3cqw;width:2px;background:#ffad7299;content:""}
+li span{color:#dbe0ec;font-size:1.87cqw}
+blockquote{margin:1cqw 0 4cqw;font-size:4.2cqw;line-height:1.15;font-weight:bold;color:#ffad72;letter-spacing:-.035em}
+a,code{color:#ffbf95}nav{position:absolute;bottom:1cqw;right:3cqw;display:flex;align-items:center;gap:1cqw;color:#c5cbd6;font-size:1.4cqw}
+button{background:none;border:0;color:inherit;font-size:2.5cqw;cursor:pointer;padding:.2cqw .9cqw}button:disabled{opacity:.3}
+@media(prefers-reduced-motion:no-preference){section.active{animation:show .25s ease-out}@keyframes show{from{opacity:.3;transform:translateY(6px)}}}
+table{width:100%;border-collapse:collapse;font-size:2cqw;margin:1cqw 0}th,td{text-align:left;padding:.7cqw .9cqw;border-bottom:1px solid #ffffff30}th{color:#ffad72}code{font-size:.9em}
+@media print{body,main{display:block;width:100%;height:auto}section,section.active{position:relative;display:flex;aspect-ratio:16/9;break-after:page}nav{display:none}}
+</style></head><body><main>SLIDE_CONTENT
+<nav><button aria-label="Previous slide">‹</button><span aria-live="polite"></span><button aria-label="Next slide">›</button></nav>
+</main><script>
+const pages=[...document.querySelectorAll('section')], [prev,next]=document.querySelectorAll('button')
+let i=0
+function go(n){i=Math.max(0,Math.min(n,pages.length-1));pages.forEach((s,j)=>s.classList.toggle('active',i===j));prev.disabled=!i;next.disabled=i===pages.length-1;document.querySelector('nav span').textContent=(i+1)+' / '+pages.length}
+prev.onclick=()=>go(i-1);next.onclick=()=>go(i+1)
+document.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='PageDown')go(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')go(i-1);if(e.key==='Home')go(0);if(e.key==='End')go(pages.length-1)}
+go(0)
+</script></body></html>

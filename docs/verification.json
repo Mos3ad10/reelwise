@@ -1,0 +1,13 @@
+{
+  "pdf_pages": 4,
+  "content_checks": "passed",
+  "credential_scan": "passed",
+  "files_scanned": [
+    "docs\\PROJECT_DOCUMENTATION.html",
+    "docs\\PROJECT_DOCUMENTATION.pdf",
+    "docs\\VERIFICATION.md",
+    "presentation\\index.html",
+    "presentation\\slides.md",
+    "presentation\\template.html"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "url": "http://localhost:8000",
+  "query": "Show me films starring Tom Holland, excluding Spider-Man films",
+  "exact": 40,
+  "displayed_posters": 10,
+  "loaded_posters": 10,
+  "excluded_indirect_spiderman_short": true,
+  "provider_links": 10,
+  "evaluation_charts": 15,
+  "loaded_evaluation_charts": 15,
+  "horizontal_overflow": false,
+  "method": "CUA browser controls and read-only rendered DOM checks"
+}

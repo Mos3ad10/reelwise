@@ -1,0 +1,7 @@
+{
+  "reason": "UI review found Peter's To-Do List, a Spider-Man short with an indirect title. Added Peter Parker / Spider-Verse exclusion aliases.",
+  "source": "https://mubi.com/en/us/films/peter-s-to-do-list",
+  "affected_responses": 10,
+  "original_evidence": "reports/tmdb-pre-franchise-fix/",
+  "evaluation_note": "Affected Dev/Held-out prompts rerun across all five methods after a functional UI regression fix. Final held-out results are regression validation, not an untouched test-set claim."
+}

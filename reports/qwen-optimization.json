@@ -1,0 +1,101 @@
+{
+  "before": {
+    "dev": {
+      "requests": 50,
+      "fallbacks": 12,
+      "causes": {
+        "timeout": 0,
+        "invalid_json": 0,
+        "flat_scores": 12,
+        "missing_ids": 0,
+        "http_error": 0
+      },
+      "mean_ms": 9544.230199999998,
+      "mean_prompt_tokens": 5371.34,
+      "mean_output_tokens": 239.58,
+      "model_calls": 98
+    },
+    "test": {
+      "requests": 40,
+      "fallbacks": 10,
+      "causes": {
+        "timeout": 0,
+        "invalid_json": 0,
+        "flat_scores": 8,
+        "missing_ids": 0,
+        "http_error": 2
+      },
+      "mean_ms": 12468.27575,
+      "mean_prompt_tokens": 5847.15,
+      "mean_output_tokens": 269.575,
+      "model_calls": 87
+    }
+  },
+  "after": {
+    "dev": {
+      "requests": 50,
+      "fallbacks": 0,
+      "causes": {
+        "timeout": 0,
+        "invalid_json": 0,
+        "flat_scores": 0,
+        "missing_ids": 0,
+        "http_error": 0
+      },
+      "mean_ms": 2464.2576000000004,
+      "mean_prompt_tokens": 1449.44,
+      "mean_output_tokens": 56.6,
+      "model_calls": 45
+    },
+    "test": {
+      "requests": 40,
+      "fallbacks": 0,
+      "causes": {
+        "timeout": 0,
+        "invalid_json": 0,
+        "flat_scores": 0,
+        "missing_ids": 0,
+        "http_error": 0
+      },
+      "mean_ms": 2819.69875,
+      "mean_prompt_tokens": 1594.075,
+      "mean_output_tokens": 62.75,
+      "model_calls": 40
+    }
+  },
+  "gates": {
+    "dev": {
+      "fallback_below_5pct": true,
+      "mean_below_4s": true,
+      "precision_not_below_hybrid": true,
+      "ndcg_improves": true,
+      "same_membership": true
+    },
+    "test": {
+      "fallback_below_5pct": true,
+      "mean_below_4s": true,
+      "precision_not_below_hybrid": true,
+      "ndcg_improves": true,
+      "same_membership": true
+    },
+    "heldout_precision_floor": true
+  },
+  "root_causes": [
+    "20 flat-score rejections after corrective retries",
+    "2 HTTP 500 errors confirmed as CUDA out-of-memory in Ollama server.log",
+    "large repeated candidate profiles and long per-ID score responses",
+    "inferred keywords/exclusions changed candidates on three held-out topic queries"
+  ],
+  "changes": {
+    "pool": 12,
+    "overview_chars": 120,
+    "context_tokens": 4096,
+    "format": "json",
+    "think": false,
+    "client_read_timeout_seconds": 120,
+    "fusion": "0.80 * minmax_hybrid + 0.20 * minmax_qwen",
+    "membership": "Pre-rerank ten preserved; fixed benchmark queries share Hybrid deterministic intent",
+    "raw_score_scale": 100,
+    "normalized_score_scale": 1
+  }
+}

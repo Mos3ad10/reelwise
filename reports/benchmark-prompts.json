@@ -1,0 +1,797 @@
+{
+  "dev": [
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Adventure movie",
+      "rules": {
+        "genre": "Adventure"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Horror movie",
+      "rules": {
+        "genre": "Horror"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Animation movie",
+      "rules": {
+        "genre": "Animation"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Sci-Fi movie",
+      "rules": {
+        "genre": "Sci-Fi"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Thriller movie",
+      "rules": {
+        "genre": "Thriller"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Action movie",
+      "rules": {
+        "genre": "Action"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Drama movie",
+      "rules": {
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Crime movie",
+      "rules": {
+        "genre": "Crime"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Comedy movie",
+      "rules": {
+        "genre": "Comedy"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "genre",
+      "prompt": "Recommend a highly rated Fantasy movie",
+      "rules": {
+        "genre": "Fantasy"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend English Thriller films",
+      "rules": {
+        "language": "English",
+        "genre": "Thriller"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend French Drama films",
+      "rules": {
+        "language": "French",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Japanese Animation films",
+      "rules": {
+        "language": "Japanese",
+        "genre": "Animation"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Korean Thriller films",
+      "rules": {
+        "language": "Korean",
+        "genre": "Thriller"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Hindi Drama films",
+      "rules": {
+        "language": "Hindi",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Spanish Comedy films",
+      "rules": {
+        "language": "Spanish",
+        "genre": "Comedy"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Italian Crime films",
+      "rules": {
+        "language": "Italian",
+        "genre": "Crime"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend German Drama films",
+      "rules": {
+        "language": "German",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Mandarin Action films",
+      "rules": {
+        "language": "Mandarin",
+        "genre": "Action"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "Recommend Arabic Drama films",
+      "rules": {
+        "language": "Arabic",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Tom Hanks",
+      "rules": {
+        "actor": "Tom Hanks"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Tom Holland",
+      "rules": {
+        "actor": "Tom Holland"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Brad Pitt",
+      "rules": {
+        "actor": "Brad Pitt"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Emma Stone",
+      "rules": {
+        "actor": "Emma Stone"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Scarlett Johansson",
+      "rules": {
+        "actor": "Scarlett Johansson"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Leonardo DiCaprio",
+      "rules": {
+        "actor": "Leonardo DiCaprio"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Keanu Reeves",
+      "rules": {
+        "actor": "Keanu Reeves"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Robert Downey Jr.",
+      "rules": {
+        "actor": "Robert Downey Jr."
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Christian Bale",
+      "rules": {
+        "actor": "Christian Bale"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Show me films starring Meryl Streep",
+      "rules": {
+        "actor": "Meryl Streep"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Christopher Nolan",
+      "rules": {
+        "director": "Christopher Nolan"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Steven Spielberg",
+      "rules": {
+        "director": "Steven Spielberg"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Martin Scorsese",
+      "rules": {
+        "director": "Martin Scorsese"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Quentin Tarantino",
+      "rules": {
+        "director": "Quentin Tarantino"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Denis Villeneuve",
+      "rules": {
+        "director": "Denis Villeneuve"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Greta Gerwig",
+      "rules": {
+        "director": "Greta Gerwig"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Bong Joon Ho",
+      "rules": {
+        "director": "Bong Joon Ho"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Sofia Coppola",
+      "rules": {
+        "director": "Sofia Coppola"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by James Cameron",
+      "rules": {
+        "director": "James Cameron"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "Show me films directed by Stanley Kubrick",
+      "rules": {
+        "director": "Stanley Kubrick"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me films starring Tom Holland, excluding Spider-Man films",
+      "rules": {
+        "actor": "Tom Holland",
+        "exclude_titles": [
+          "Spider-Man"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me films starring Tom Hanks, excluding Toy Story films",
+      "rules": {
+        "actor": "Tom Hanks",
+        "exclude_titles": [
+          "Toy Story"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me the movie titled Titanic",
+      "rules": {
+        "title": "Titanic"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me the movie titled Inception",
+      "rules": {
+        "title": "Inception"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me the movie titled The Matrix",
+      "rules": {
+        "title": "The Matrix"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me the movie titled Alien",
+      "rules": {
+        "title": "Alien"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Show me the movie titled Am\u00e9lie",
+      "rules": {
+        "title": "Am\u00e9lie"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Recommend Crime without Horror",
+      "rules": {
+        "genre": "Crime",
+        "exclude": [
+          "Horror"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Recommend Comedy without Romance",
+      "rules": {
+        "genre": "Comedy",
+        "exclude": [
+          "Romance"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "entity_negative",
+      "prompt": "Recommend Sci-Fi without Horror",
+      "rules": {
+        "genre": "Sci-Fi",
+        "exclude": [
+          "Horror"
+        ]
+      },
+      "subgenres": []
+    }
+  ],
+  "test": [
+    {
+      "category": "language",
+      "prompt": "I would like a French Comedy film tonight",
+      "rules": {
+        "language": "French",
+        "genre": "Comedy"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a Japanese Drama film tonight",
+      "rules": {
+        "language": "Japanese",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a Korean Action film tonight",
+      "rules": {
+        "language": "Korean",
+        "genre": "Action"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a Spanish Thriller film tonight",
+      "rules": {
+        "language": "Spanish",
+        "genre": "Thriller"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a German Documentary film tonight",
+      "rules": {
+        "language": "German",
+        "genre": "Documentary"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a Italian Romance film tonight",
+      "rules": {
+        "language": "Italian",
+        "genre": "Romance"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a English Mystery film tonight",
+      "rules": {
+        "language": "English",
+        "genre": "Mystery"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "language",
+      "prompt": "I would like a Hindi Romance film tonight",
+      "rules": {
+        "language": "Hindi",
+        "genre": "Romance"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Adventure starring Tom Holland",
+      "rules": {
+        "actor": "Tom Holland",
+        "genre": "Adventure"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Drama starring Meryl Streep",
+      "rules": {
+        "actor": "Meryl Streep",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Thriller starring Scarlett Johansson",
+      "rules": {
+        "actor": "Scarlett Johansson",
+        "genre": "Thriller"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Drama starring Christian Bale",
+      "rules": {
+        "actor": "Christian Bale",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Drama starring Jennifer Lawrence",
+      "rules": {
+        "actor": "Jennifer Lawrence",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Romance starring Ryan Gosling",
+      "rules": {
+        "actor": "Ryan Gosling",
+        "genre": "Romance"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Action starring Denzel Washington",
+      "rules": {
+        "actor": "Denzel Washington",
+        "genre": "Action"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "cast",
+      "prompt": "Find Drama starring Natalie Portman",
+      "rules": {
+        "actor": "Natalie Portman",
+        "genre": "Drama"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Alfred Hitchcock",
+      "rules": {
+        "director": "Alfred Hitchcock"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Francis Ford Coppola",
+      "rules": {
+        "director": "Francis Ford Coppola"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Ridley Scott",
+      "rules": {
+        "director": "Ridley Scott"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Wes Anderson",
+      "rules": {
+        "director": "Wes Anderson"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by David Fincher",
+      "rules": {
+        "director": "David Fincher"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Hayao Miyazaki",
+      "rules": {
+        "director": "Hayao Miyazaki"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Ang Lee",
+      "rules": {
+        "director": "Ang Lee"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "director",
+      "prompt": "I would like a film directed by Pedro Almod\u00f3var",
+      "rules": {
+        "director": "Pedro Almod\u00f3var"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Adventure without Romance",
+      "rules": {
+        "genre": "Adventure",
+        "exclude": [
+          "Romance"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Drama without Action or Horror",
+      "rules": {
+        "genre": "Drama",
+        "exclude": [
+          "Action",
+          "Horror"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "English Thriller without Sci-Fi",
+      "rules": {
+        "genre": "Thriller",
+        "language": "English",
+        "exclude": [
+          "Sci-Fi"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Animation without Crime",
+      "rules": {
+        "genre": "Animation",
+        "exclude": [
+          "Crime"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "French Mystery without Fantasy",
+      "rules": {
+        "genre": "Mystery",
+        "language": "French",
+        "exclude": [
+          "Fantasy"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Documentary before 2010 without Comedy",
+      "rules": {
+        "genre": "Documentary",
+        "before": 2010,
+        "exclude": [
+          "Comedy"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Comedy starring Tom Hanks, excluding Toy Story films",
+      "rules": {
+        "actor": "Tom Hanks",
+        "genre": "Comedy",
+        "exclude_titles": [
+          "Toy Story"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "negative",
+      "prompt": "Action starring Tom Holland, excluding Spider-Man films",
+      "rules": {
+        "actor": "Tom Holland",
+        "genre": "Action",
+        "exclude_titles": [
+          "Spider-Man"
+        ]
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about time travel",
+      "rules": {
+        "keyword": "time travel"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about heist",
+      "rules": {
+        "keyword": "heist"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about space travel",
+      "rules": {
+        "keyword": "space travel"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about detective",
+      "rules": {
+        "keyword": "detective"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about vampire",
+      "rules": {
+        "keyword": "vampire"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about zombie",
+      "rules": {
+        "keyword": "zombie"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about friendship",
+      "rules": {
+        "keyword": "friendship"
+      },
+      "subgenres": []
+    },
+    {
+      "category": "keyword",
+      "prompt": "Recommend movies about world war ii",
+      "rules": {
+        "keyword": "world war ii"
+      },
+      "subgenres": []
+    }
+  ]
+}

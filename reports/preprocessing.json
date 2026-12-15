@@ -1,0 +1,17 @@
+{
+  "source_rows": 1287536,
+  "nonempty_title": 1287519,
+  "nonempty_overview": 1088363,
+  "valid_poster": 851113,
+  "valid_date": 803129,
+  "released": 801392,
+  "votes_at_least_10": 103130,
+  "unique_valid_ids": 103130,
+  "retained": 100000,
+  "cap": 100000,
+  "minimum_votes": 10,
+  "as_of": "2026-12-15",
+  "source_sha256": "a1fa15d15c001d6b7123cf379e38f8be6e30456bf614505ed665d7c45abd2a84",
+  "clean_sha256": "a799669c118ff0f20c00bd708a72220b25c1d7853927537c81e045df2cf4a73a",
+  "stage_counts_are_cumulative": true
+}

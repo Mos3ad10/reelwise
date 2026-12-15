@@ -1,0 +1,15 @@
+{
+  "rows": 100000,
+  "dimension": 768,
+  "tokens": 287733,
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 4070",
+  "model": "BAAI/bge-base-en-v1.5",
+  "lexical": "BM25",
+  "k1": 1.5,
+  "b": 0.75,
+  "profile_version": 2,
+  "sha256": "a799669c118ff0f20c00bd708a72220b25c1d7853927537c81e045df2cf4a73a",
+  "build_seconds": 257.26,
+  "source": "alanvourch/tmdb-movies-daily-updates"
+}

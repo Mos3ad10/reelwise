@@ -1,0 +1,10 @@
+{
+  "responses": 450,
+  "splits": {
+    "dev": 250,
+    "test": 200
+  },
+  "source_rows": 100000,
+  "metric_recomputation": "passed",
+  "model_fallbacks_retained": 0
+}
